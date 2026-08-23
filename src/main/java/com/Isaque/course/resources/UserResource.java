@@ -38,7 +38,7 @@ public class UserResource {
 		return ResponseEntity.ok().body(obj);
 	}
 	
-	//o @RequestBody serve para o obj ser deserializado no para um objeto User//
+	//o @RequestBody serve para o obj ser deserializado no para um objeto User
 	@PostMapping
 	public ResponseEntity<User> insert(@RequestBody User obj){
 		obj = service.insert(obj);
